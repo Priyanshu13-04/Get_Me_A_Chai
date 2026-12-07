@@ -176,8 +176,8 @@ const PaymentPage = ({ username }) => {
                     <div className="makePayment w-full md:w-1/2 bg-slate-900 rounded-lg text-white px-2 md:p-10">
                         <h2 className='text-2xl font-bold my-5'>Make a Payment</h2>
                         <div className='flex gap-2 flex-col'>
-                            <input onChange={handleChange} value={paymentform.name} name='name' type="text" autoComplete='off' className='payment-input w-full p-3 rounded-lg bg-slate-800 text-white' placeholder='Enter Name (min 3 chars)' />
-                            <input onChange={handleChange} value={paymentform.message} name='message' type="text" autoComplete='off' className='payment-input w-full p-3 rounded-lg bg-slate-800 text-white' placeholder='Enter Message (min 4 chars)' />
+                            <input onChange={handleChange} value={paymentform.name} name='name' id='supporter_donor_name' type="text" autoComplete='new-password' className='payment-input w-full p-3 rounded-lg bg-slate-800 text-white' placeholder='Enter Name (min 3 chars)' />
+                            <input onChange={handleChange} value={paymentform.message} name='message' id='supporter_donor_message' type="text" autoComplete='new-password' className='payment-input w-full p-3 rounded-lg bg-slate-800 text-white' placeholder='Enter Message (min 4 chars)' />
                             <input onChange={handleChange} value={paymentform.amount} name="amount" type="number" min="1" autoComplete='off' className='payment-input w-full p-3 rounded-lg bg-slate-800 text-white' placeholder='Enter Amount (₹)' />
 
                             <button
