@@ -15,7 +15,7 @@ export default function Home() {
           <Link href="/login">
             <button
               type="button"
-              className="text-white bg-gradient-to-r from-[#9575FF] via-[#6633EE] to-[#3B16A8] hover:bg-gradient-to-br font-medium rounded-full text-sm px-6 py-2.5 text-center leading-5 transition-all duration-500 ease-in-out hover:brightness-110 hover:shadow-[0_0_20px_rgba(102,51,238,0.45)] active:brightness-90"
+              className="cursor-pointer text-white bg-gradient-to-r from-[#9575FF] via-[#6633EE] to-[#3B16A8] hover:bg-gradient-to-br font-medium rounded-full text-sm px-6 py-2.5 text-center leading-5 transition-all duration-500 ease-in-out hover:brightness-110 hover:shadow-[0_0_20px_rgba(102,51,238,0.45)] active:brightness-90"
             >
               Start here
             </button>
@@ -24,7 +24,7 @@ export default function Home() {
           <Link href="/about">
             <button
               type="button"
-              className="text-white bg-gradient-to-r from-[#9575FF] via-[#6633EE] to-[#3B16A8] hover:bg-gradient-to-br font-medium rounded-full text-sm px-6 py-2.5 text-center leading-5 transition-all duration-500 ease-in-out hover:brightness-110 hover:shadow-[0_0_20px_rgba(102,51,238,0.45)] active:brightness-90"
+              className="cursor-pointer text-white bg-gradient-to-r from-[#9575FF] via-[#6633EE] to-[#3B16A8] hover:bg-gradient-to-br font-medium rounded-full text-sm px-6 py-2.5 text-center leading-5 transition-all duration-500 ease-in-out hover:brightness-110 hover:shadow-[0_0_20px_rgba(102,51,238,0.45)] active:brightness-90"
             >
               Read more
             </button>
