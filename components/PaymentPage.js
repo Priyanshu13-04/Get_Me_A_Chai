@@ -175,30 +175,48 @@ const PaymentPage = ({ username }) => {
 
                     <div className="makePayment w-full md:w-1/2 bg-slate-900 rounded-lg text-white px-2 md:p-10">
                         <h2 className='text-2xl font-bold my-5'>Make a Payment</h2>
-                        <div className='flex gap-2 flex-col'>
+                        <form autoComplete="off" onSubmit={(e) => e.preventDefault()} className='flex gap-2 flex-col'>
                             <input
                                 onChange={handleChange}
                                 value={paymentform.name}
-                                name="name"
-                                id="supporter_donor_name"
-                                type="text"
-                                autoComplete="off"
+                                name='name'
+                                type="search"
+                                autoComplete='one-time-code'
+                                autoCorrect='off'
+                                autoCapitalize='off'
                                 spellCheck={false}
-                                className="payment-input w-full p-3 rounded-lg bg-slate-800 text-white"
-                                placeholder="Enter Name (min 3 chars)"
+                                data-lpignore="true"
+                                data-form-type="other"
+                                className='payment-input w-full p-3 rounded-lg bg-slate-800 text-white outline-none'
+                                placeholder='Enter Name (min 3 chars)'
                             />
-
                             <input
                                 onChange={handleChange}
                                 value={paymentform.message}
-                                name="message"
-                                id="supporter_donor_message"
-                                type="text"
-                                autoComplete="off"
+                                name='message'
+                                type="search"
+                                autoComplete='one-time-code'
+                                autoCorrect='off'
+                                autoCapitalize='off'
                                 spellCheck={false}
-                                className="payment-input w-full p-3 rounded-lg bg-slate-800 text-white"
-                                placeholder="Enter Message (min 4 chars)"
+                                data-lpignore="true"
+                                data-form-type="other"
+                                className='payment-input w-full p-3 rounded-lg bg-slate-800 text-white outline-none'
+                                placeholder='Enter Message (min 4 chars)'
                             />
+                            <input
+                                onChange={handleChange}
+                                value={paymentform.amount}
+                                name="amount"
+                                type="number"
+                                min="1"
+                                autoComplete='one-time-code'
+                                data-lpignore="true"
+                                data-form-type="other"
+                                className='payment-input w-full p-3 rounded-lg bg-slate-800 text-white outline-none'
+                                placeholder='Enter Amount (₹)'
+                            />
+
                             <button
                                 onClick={() => pay(Number.parseInt(paymentform.amount, 10) * 100)}
                                 disabled={loading || isFormInvalid || !paymentform.amount}
@@ -207,7 +225,7 @@ const PaymentPage = ({ username }) => {
                             >
                                 {loading ? "Processing..." : "Pay"}
                             </button>
-                        </div>
+                        </form>
 
                         <div className='flex flex-col md:flex-row gap-2 mt-5'>
                             <button disabled={loading || isFormInvalid} className='bg-slate-800 p-3 rounded-lg hover:bg-slate-700 disabled:opacity-50 disabled:cursor-not-allowed' onClick={() => pay(1000)}>Pay ₹10</button>
