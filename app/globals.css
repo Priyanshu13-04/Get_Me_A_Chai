@@ -1,18 +1,14 @@
+@import "tailwindcss";
 
-/* Fix Chrome autofill white background on payment inputs */
-.payment-input:-webkit-autofill,
-.payment-input:-webkit-autofill:hover,
-.payment-input:-webkit-autofill:focus,
-.payment-input:-webkit-autofill:active {
-    -webkit-box-shadow: 0 0 0 1000px #1e293b inset !important;
-    box-shadow: 0 0 0 1000px #1e293b inset !important;
-    -webkit-text-fill-color: #ffffff !important;
-    caret-color: #ffffff !important;
-    transition: background-color 5000s ease-in-out 0s;
+.invertImg {
+    filter: invert(0.23);
 }
 
-/* Standard autofill styling */
-.payment-input:autofill {
+input.payment-input:-webkit-autofill,
+input.payment-input:-webkit-autofill:hover,
+input.payment-input:-webkit-autofill:focus {
+    -webkit-text-fill-color: white !important;
+    -webkit-box-shadow: 0 0 0 1000px #1e293b inset !important;
     background-color: #1e293b !important;
-    color: #ffffff !important;
+    caret-color: white !important;
 }
