@@ -1,28 +1,18 @@
-@import "tailwindcss";
 
-.invertImg {
-    filter: invert(0.23);
-}
-
-/* Keep payment fields dark when Chrome previews or restores a saved value. */
-.payment-input {
-    background-color: #1e293b !important;
-    background-image: none !important;
-    color: #ffffff !important;
-    color-scheme: dark;
-}
-
+/* Fix Chrome autofill white background on payment inputs */
 .payment-input:-webkit-autofill,
 .payment-input:-webkit-autofill:hover,
 .payment-input:-webkit-autofill:focus,
-.payment-input:-webkit-autofill:active,
-.payment-input:autofill {
+.payment-input:-webkit-autofill:active {
     -webkit-box-shadow: 0 0 0 1000px #1e293b inset !important;
     box-shadow: 0 0 0 1000px #1e293b inset !important;
     -webkit-text-fill-color: #ffffff !important;
-    color: #ffffff !important;
-    caret-color: #ffffff;
+    caret-color: #ffffff !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Standard autofill styling */
+.payment-input:autofill {
     background-color: #1e293b !important;
-    background-image: none !important;
-    transition: background-color 9999s ease-in-out 0s;
+    color: #ffffff !important;
 }
