@@ -11,7 +11,8 @@ export const authoptions = NextAuth({
       clientSecret: process.env.GITHUB_SECRET,
       authorization: {
         params: {
-          prompt: "login",
+          scope: "read:user user:email",
+          prompt: "consent",
         },
       },
     }),
