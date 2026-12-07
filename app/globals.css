@@ -1,5 +1,17 @@
+
 @import "tailwindcss";
 
-.invertImg{
-    filter:invert(0.23)
+.invertImg {
+    filter: invert(0.23);
+}
+
+/* Keep input background dark when Chrome autofills */
+.payment-input:-webkit-autofill,
+.payment-input:-webkit-autofill:hover,
+.payment-input:-webkit-autofill:focus,
+.payment-input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #1e293b inset !important;
+    -webkit-text-fill-color: white !important;
+    caret-color: white;
+    transition: background-color 9999s ease-in-out 0s;
 }
